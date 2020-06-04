@@ -11,4 +11,4 @@ BASE URL
 
 # 망고픽(eatdeal)
 ### [망고픽 목록 조회](https://github.com/rkdls8268/MangoPlate/wiki/%EB%A7%9D%EA%B3%A0%ED%94%BD-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
-### [망고픽 스크랩]()
+### [망고픽 스크랩](https://github.com/rkdls8268/MangoPlate/wiki/%EB%A7%9D%EA%B3%A0%ED%94%BD-%EC%8A%A4%ED%81%AC%EB%9E%A9)
